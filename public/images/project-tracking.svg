@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="620" rx="36" fill="url(#g)"/>
+  <circle cx="760" cy="110" r="118" fill="#ffffff" opacity="0.18"/>
+  <circle cx="130" cy="520" r="150" fill="#ffffff" opacity="0.14"/>
+  <rect x="86" y="88" width="728" height="444" rx="36" fill="#ffffff" opacity="0.94"/>
+  <rect x="132" y="138" width="264" height="48" rx="14" fill="#10142f"/>
+  <rect x="132" y="218" width="205" height="20" rx="10" fill="#0ea5e9" opacity="0.9"/>
+  <rect x="132" y="256" width="335" height="18" rx="9" fill="#dbeafe"/>
+  <rect x="132" y="291" width="282" height="18" rx="9" fill="#dbeafe"/>
+  <rect x="132" y="360" width="160" height="92" rx="20" fill="#eaf2ff"/>
+  <rect x="320" y="334" width="160" height="118" rx="20" fill="#eaf2ff"/>
+  <rect x="508" y="278" width="160" height="174" rx="20" fill="#eaf2ff"/>
+  <path d="M170 424 C275 342, 355 392, 460 316 S610 230, 720 282" fill="none" stroke="#0ea5e9" stroke-width="16" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="720" cy="282" r="18" fill="#1d4ed8"/>
+  <text x="132" y="510" fill="#10142f" font-family="Arial, sans-serif" font-size="34" font-weight="800">Tracking</text>
+  <text x="132" y="550" fill="#6b7280" font-family="Arial, sans-serif" font-size="20" font-weight="600">GA4 + GTM + CAPI</text>
+</svg>

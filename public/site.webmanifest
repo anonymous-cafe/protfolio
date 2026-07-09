@@ -1,0 +1,16 @@
+{
+  "name": "RAYHAN BISWAS Portfolio",
+  "short_name": "Rayhan Portfolio",
+  "description": "Professional portfolio website for RAYHAN BISWAS.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#10142f",
+  "theme_color": "#1d74d8",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
